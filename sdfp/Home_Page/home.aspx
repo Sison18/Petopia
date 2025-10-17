@@ -512,7 +512,45 @@
         background-color:#ff7b72;
     }
 
-  
+        .comment-panel{
+            background-color: #ffe8d4;
+            margin:3rem;
+            border-radius:15px;
+            height:75%;
+            border: 1px solid #e6a678;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+            overflow:scroll;
+        }
+          .comment-panel::-webkit-scrollbar{
+            display:none;
+        }
+        .comment{
+            padding-top:0.5rem;
+            padding-left:1rem;
+            display:flex;
+            
+        }
+        #comment1, #comment2, #comment3, #comment4, #comment5, #comment6, #comment7, #comment8, #comment9, #comment10, #comment11, #comment12{
+           padding:0.3rem;
+           font-family: "Inter", serif;
+           font-weight:300;
+           font-size:10px;
+           display:flex;
+           flex-direction:row;
+            width:auto;
+        }
+        .profile-comment{
+            padding-right:5px;
+        }
+        #textbox{
+            width:99%;
+        }
+        .comment-bottom{
+            display:flex;
+        }
+        #textbox:focus{
+            outline:none;
+        }
     </style>
          <script>
              // MENU //
@@ -604,7 +642,60 @@
             <div class="transparent" id="commentcontainer">
                 <div class="comment-container" id="commentcontainer2" >
                     <asp:ImageButton ID="ImageButton33" runat="server" ImageUrl="../img/close.png" class="close-icon" OnClientClick="toggleMenu2(); return false;" Width="20px" />
- 
+                    <div class="comment-panel">
+                        <div class="comment">
+                            <asp:Image ID="Image28" CssClass="profile-comment" runat="server" src="../img/pup2.png"  width="25px"/>
+                            <asp:TextBox ID="comment1" runat="server" Text="Impressive!" Enabled="false" ></asp:TextBox>
+                        </div>
+                        <div class="comment">
+                            <asp:Image ID="Image29" CssClass="profile-comment" runat="server" src="../img/jumpingcat.png"  width="25px"/>
+                            <asp:TextBox ID="comment2" runat="server" Text="Nice pic!" Enabled="false" ></asp:TextBox>
+                        </div>
+                        <div class="comment">
+                            <asp:Image ID="Image30" CssClass="profile-comment" runat="server" src="../img/lizard.png"  width="25px"/>
+                            <asp:TextBox ID="comment3" runat="server" Text="I love it" Enabled="false" ></asp:TextBox>
+                        </div>
+                        <div class="comment">
+                            <asp:Image ID="Image31" CssClass="profile-comment" runat="server" src="../img/insect.png"  width="25px"/>
+                            <asp:TextBox ID="comment4" runat="server" Text="woahhhhhhhhhhhhhhhhhh" Enabled="false" ></asp:TextBox>
+                        </div>
+                        <div class="comment">
+                            <asp:Image ID="Image32" CssClass="profile-comment" runat="server" src="../img/rat.png"  width="25px"/>
+                            <asp:TextBox ID="comment5" runat="server" Text="HAHAHAHAHAHAHHA daym" Enabled="false" ></asp:TextBox>
+                        </div>
+                        <div class="comment">
+                            <asp:Image ID="Image33" CssClass="profile-comment" runat="server" src="../img/pup3.png"  width="25px"/>
+                            <asp:TextBox ID="comment6" runat="server" Text="amazing!" Enabled="false" ></asp:TextBox>
+                        </div>
+                        <div class="comment">
+                            <asp:Image ID="Image34" CssClass="profile-comment" runat="server" src="../img/snake.png"  width="25px"/>
+                            <asp:TextBox ID="comment7" runat="server" Text="Lezggoooooo" Enabled="false"></asp:TextBox>
+                        </div>
+                        <div class="comment">
+                            <asp:Image ID="Image35" CssClass="profile-comment" runat="server" src="../img/c3.png"  width="25px"/>
+                            <asp:TextBox ID="comment8" runat="server" Text="wohoooo nice" Enabled="false" ></asp:TextBox>
+                        </div>
+                        <div class="comment">
+                            <asp:Image ID="Image36" CssClass="profile-comment" runat="server" src="../img/c1.png"  width="25px"/>
+                            <asp:TextBox ID="comment9" runat="server" Text="HAHAHAHAHAHAHHA" Enabled="false" ></asp:TextBox>
+                        </div>
+                        <div class="comment">
+                            <asp:Image ID="Image37" CssClass="profile-comment" runat="server" src="../img/c2.png"  width="25px"/>
+                            <asp:TextBox ID="comment10" runat="server" Text="shshshshshss" Enabled="false" ></asp:TextBox>
+                        </div>
+                        <div class="comment">
+                            <asp:Image ID="Image38" CssClass="profile-comment" runat="server" src="../img/cpup.png"  width="25px"/>
+                            <asp:TextBox ID="comment11" runat="server" Text="Pretty" Enabled="false" ></asp:TextBox>
+                        </div>
+                        <div class="comment">
+                            <asp:Image ID="Image39" CssClass="profile-comment" runat="server" src="../img/jumpingcat.png"  width="25px"/>
+                            <asp:TextBox ID="comment12" runat="server" Text="eyyyy" Enabled="false" ></asp:TextBox>
+                        </div>
+                    </div>
+                    <div class="comment-bottom">
+                        <asp:TextBox ID="textbox" runat="server" TextMode="MultiLine"></asp:TextBox>
+                         <asp:Button ID="Button1" runat="server" Text="➤" />
+                    </div>
                 </div>
             </div>
 

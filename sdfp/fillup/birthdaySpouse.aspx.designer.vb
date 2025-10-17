@@ -59,22 +59,31 @@ Partial Public Class birthdaySpouse
     Protected WithEvents year As Global.System.Web.UI.WebControls.DropDownList
 
     '''<summary>
-    '''rbYes control.
+    '''rblCondition control.
     '''</summary>
     '''<remarks>
     '''Auto-generated field.
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
-    Protected WithEvents rbYes As Global.System.Web.UI.WebControls.RadioButton
+    Protected WithEvents rblCondition As Global.System.Web.UI.WebControls.RadioButtonList
 
     '''<summary>
-    '''rbNo control.
+    '''Yes control.
     '''</summary>
     '''<remarks>
     '''Auto-generated field.
     '''To modify move field declaration from designer file to code-behind file.
     '''</remarks>
-    Protected WithEvents rbNo As Global.System.Web.UI.WebControls.RadioButton
+    Protected WithEvents Yes As Global.System.Web.UI.WebControls.ListItem
+
+    '''<summary>
+    '''No control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents No As Global.System.Web.UI.WebControls.ListItem
 
     '''<summary>
     '''DropDownList1 control.

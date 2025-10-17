@@ -81,6 +81,7 @@
     .gridItem6{
         grid-column:4/5;
         padding-left:0.5rem;
+        padding-top:0.5rem;
     }
      #imgPage{
        position:fixed;

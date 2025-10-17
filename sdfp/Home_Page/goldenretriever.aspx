@@ -15,7 +15,7 @@
              padding: 0;
              box-sizing: border-box;
              font-family: "Poppins";
-             background: linear-gradient(90deg, #FFFBEB, #ffe9c3, #FFFBEB, #ffe9c3);
+             background: linear-gradient(90deg, #FFFBEB, #388bfd, #FFFBEB, #388bfd);
              background-size: 300% 300%;
              animation: waveGradient 5s ease infinite;
              overflow:hidden;   

@@ -131,6 +131,240 @@ Partial Public Class home
     Protected WithEvents ImageButton33 As Global.System.Web.UI.WebControls.ImageButton
 
     '''<summary>
+    '''Image28 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents Image28 As Global.System.Web.UI.WebControls.Image
+
+    '''<summary>
+    '''comment1 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents comment1 As Global.System.Web.UI.WebControls.TextBox
+
+    '''<summary>
+    '''Image29 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents Image29 As Global.System.Web.UI.WebControls.Image
+
+    '''<summary>
+    '''comment2 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents comment2 As Global.System.Web.UI.WebControls.TextBox
+
+    '''<summary>
+    '''Image30 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents Image30 As Global.System.Web.UI.WebControls.Image
+
+    '''<summary>
+    '''comment3 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents comment3 As Global.System.Web.UI.WebControls.TextBox
+
+    '''<summary>
+    '''Image31 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents Image31 As Global.System.Web.UI.WebControls.Image
+
+    '''<summary>
+    '''comment4 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents comment4 As Global.System.Web.UI.WebControls.TextBox
+
+    '''<summary>
+    '''Image32 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents Image32 As Global.System.Web.UI.WebControls.Image
+
+    '''<summary>
+    '''comment5 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents comment5 As Global.System.Web.UI.WebControls.TextBox
+
+    '''<summary>
+    '''Image33 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents Image33 As Global.System.Web.UI.WebControls.Image
+
+    '''<summary>
+    '''comment6 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents comment6 As Global.System.Web.UI.WebControls.TextBox
+
+    '''<summary>
+    '''Image34 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents Image34 As Global.System.Web.UI.WebControls.Image
+
+    '''<summary>
+    '''comment7 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents comment7 As Global.System.Web.UI.WebControls.TextBox
+
+    '''<summary>
+    '''Image35 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents Image35 As Global.System.Web.UI.WebControls.Image
+
+    '''<summary>
+    '''comment8 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents comment8 As Global.System.Web.UI.WebControls.TextBox
+
+    '''<summary>
+    '''Image36 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents Image36 As Global.System.Web.UI.WebControls.Image
+
+    '''<summary>
+    '''comment9 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents comment9 As Global.System.Web.UI.WebControls.TextBox
+
+    '''<summary>
+    '''Image37 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents Image37 As Global.System.Web.UI.WebControls.Image
+
+    '''<summary>
+    '''comment10 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents comment10 As Global.System.Web.UI.WebControls.TextBox
+
+    '''<summary>
+    '''Image38 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents Image38 As Global.System.Web.UI.WebControls.Image
+
+    '''<summary>
+    '''comment11 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents comment11 As Global.System.Web.UI.WebControls.TextBox
+
+    '''<summary>
+    '''Image39 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents Image39 As Global.System.Web.UI.WebControls.Image
+
+    '''<summary>
+    '''comment12 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents comment12 As Global.System.Web.UI.WebControls.TextBox
+
+    '''<summary>
+    '''textbox control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents textbox As Global.System.Web.UI.WebControls.TextBox
+
+    '''<summary>
+    '''Button1 control.
+    '''</summary>
+    '''<remarks>
+    '''Auto-generated field.
+    '''To modify move field declaration from designer file to code-behind file.
+    '''</remarks>
+    Protected WithEvents Button1 As Global.System.Web.UI.WebControls.Button
+
+    '''<summary>
     '''ChatBoxPanel control.
     '''</summary>
     '''<remarks>

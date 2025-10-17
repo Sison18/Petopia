@@ -1,10 +1,48 @@
 ﻿Imports System.IO
+Imports MySql.Data.MySqlClient
 
 Public Class Information
     Inherits System.Web.UI.Page
 
-    Protected Sub Page_Load(ByVal sender As Object, ByVal e As System.EventArgs) Handles Me.Load
+    Protected Sub Page_Load(ByVal sender As Object, ByVal e As EventArgs) Handles Me.Load
+        If Not IsPostBack Then
+            LoadData()
+        End If
+    End Sub
 
+    Private Sub LoadData()
+        ' Connection string to connect to your MySQL database
+        Dim connectionString As String = "Server=127.0.0.1;Database=petrecords;Uid=root;Pwd=sison_09182024;"
+        Dim query As String = "SELECT Name, Breed, Birthday, Age, Weight, Gender, SpayedNeutered, SNDate, DistinctFeature FROM Pets WHERE ID = @ID"
+
+        Using connection As New MySqlConnection(connectionString)
+            Try
+                connection.Open()
+                Dim cmd As New MySqlCommand(query, connection)
+                cmd.Parameters.AddWithValue("@ID", Request.QueryString("id")) ' Assuming you're passing an ID via query string
+
+                Dim reader As MySqlDataReader = cmd.ExecuteReader()
+
+                If reader.Read() Then
+                    ' Assign the data from the database to the TextBoxes
+                    txtName.Text = reader("Name").ToString()
+                    txtBreed.Text = reader("Breed").ToString()
+                    txtBirthday.Text = Convert.ToDateTime(reader("Birthday")).ToString("yyyy-MM-dd")
+                    txtAge.Text = reader("Age").ToString()
+                    txtWeight.Text = reader("Weight").ToString()
+                    txtGender.Text = reader("Gender").ToString()
+                    txtSN.Text = If(reader("SpayedNeutered").ToString() = "1", "Yes", "No")
+                    txtSNDate.Text = If(IsDBNull(reader("SNDate")), "", Convert.ToDateTime(reader("SNDate")).ToString("yyyy-MM-dd"))
+                    txtDF.Text = reader("DistinctFeature").ToString()
+                Else
+                    MessageLabel.Text = "No data found for the specified ID."
+                End If
+
+                reader.Close()
+            Catch ex As Exception
+                MessageLabel.Text = "Error: " & ex.Message
+            End Try
+        End Using
     End Sub
 
     Protected Sub btnBack_Click(sender As Object, e As EventArgs) Handles btnBack.Click
@@ -50,4 +88,7 @@ Public Class Information
             MessageLabel.Text = "Please select an image to upload."
         End If
     End Sub
+
+
+
 End Class

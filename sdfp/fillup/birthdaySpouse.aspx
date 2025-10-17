@@ -66,10 +66,11 @@
          }
 
         .date {
-            display: flex;
+            display:flex;
+            
             gap: 10px;
-            justify-content: center;
-            align-items: center;
+            
+            
         }
 
         .custom-dropdown {
@@ -124,7 +125,7 @@
          #btnNext {  
            width:8%;
            position:absolute;
-           right:4rem;
+           right:8rem;
            bottom:4rem; 
          }
             #btnNext:hover{
@@ -151,7 +152,7 @@
                 background-color: orange; 
              }
         #imgPage{
-           margin-top:1rem;
+           margin-top:2rem;
            margin-left:50rem;
            width:20vw;
            padding-bottom:100px;
@@ -160,6 +161,30 @@
              display:none;
          }
     </style>
+    <script type="text/javascript">
+        function toggleSpecifiedTextbox() {
+            var yesOption = document.getElementById('<%= rblCondition.ClientID %>_0');
+            var specifiedTextbox = document.getElementById('<%= DropDownList1.ClientID %>');
+            var specifiedTextbox2 = document.getElementById('<%= DropDownList2.ClientID %>');
+            var specifiedTextbox3 = document.getElementById('<%= DropDownList3.ClientID %>');
+
+
+            if (yesOption.checked) {
+
+                specifiedTextbox.style.display = "block";
+                specifiedTextbox2.style.display = "block";
+                specifiedTextbox3.style.display = "block";
+
+                
+
+            } else {
+                specifiedTextbox.style.display = "none";
+                specifiedTextbox2.style.display = "none";
+                specifiedTextbox3.style.display = "none";
+
+            }
+        }
+    </script>
 </head>
 <body>
     <form id="form1" runat="server">
@@ -170,7 +195,7 @@
 
         <div class="container">
             <p class="birthday">Birthday</p>
-            <div class="date">
+            <div class="date2">
                 <asp:DropDownList ID="month" runat="server" CssClass="custom-dropdown">
                     <asp:ListItem Value="Jan">Jan</asp:ListItem>
                     <asp:ListItem Value="Feb">Feb</asp:ListItem>
@@ -253,13 +278,14 @@
             <hr style="border: 1px solid white;margin-top:4rem; width:100%;" />
 
             <p class="birthday">Spayed/Neutered</p>
-            <div id="rblCondition">
-                <asp:RadioButton ID="rbYes" runat="server" GroupName="Options" Text="Yes" CssClass="custom-checkbox" />
-                <asp:RadioButton ID="rbNo" runat="server" GroupName="Options" Text="No" CssClass="custom-checkbox" />
-            </div>
+     
+            <asp:RadioButtonList ID="rblCondition" runat="server" RepeatDirection="Horizontal" AutoPostBack="false" ClientIDMode="Static" onchange="toggleSpecifiedTextbox()" CssClass="orange-radio-list">
+                <asp:ListItem CssClass="custom-checkbox" id="Yes" Text="Yes" Value="Yes" />
+                <asp:ListItem CssClass="custom-checkbox" ID="No" Text="No" Value="No" />
+            </asp:RadioButtonList>
             <p class="ifYes">If yes, Spayed/Neutered</p>
             <div class="date">
-                 <asp:DropDownList ID="DropDownList1" runat="server" CssClass="custom-dropdown">
+                 <asp:DropDownList  runat="server" CssClass="custom-dropdown" id="DropDownList1">
                      <asp:ListItem Value="Jan">Jan</asp:ListItem>
                      <asp:ListItem Value="Feb">Feb</asp:ListItem>
                      <asp:ListItem Value="Mar">Mar</asp:ListItem>

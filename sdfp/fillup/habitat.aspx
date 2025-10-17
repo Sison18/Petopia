@@ -28,10 +28,10 @@
           margin:1rem;
       }
       #btnNext {  
-        float:right;
         width:8%;
-        margin-top:4rem;
-        margin-right:46rem;
+       position:fixed;
+        right:8rem;
+        bottom:4rem; 
       }
             #btnNext:hover{
                 opacity:60%;
@@ -94,14 +94,14 @@
     <script type="text/javascript">
         function toggleSpecifiedTextbox() {
             var yesOption = document.getElementById('<%= rblCondition.ClientID %>_0');
-            var specifiedTextbox = document.getElementById('<%= FrequencyDropDown.ClientID %>');
+             var specifiedTextbox = document.getElementById('<%= FrequencyDropDown.ClientID %>');
 
-            if (yesOption.checked) {
-                specifiedTextbox.style.display = "block";
-            } if else {
-                specifiedTextbox.style.display = "none";
-            }
-        }
+             if (yesOption.checked) {
+                 specifiedTextbox.style.display = "block";
+             } else {
+                 specifiedTextbox.style.display = "none";
+             }
+         }
     </script>
 </head>
 <body>

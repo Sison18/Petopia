@@ -4,8 +4,7 @@ Public Class vaccination
     Inherits System.Web.UI.Page
 
     Protected Sub Page_Load(sender As Object, e As EventArgs) Handles Me.Load
-        ' Simulate server-side processing
-        System.Threading.Thread.Sleep(500) ' Simulates a 3-second delay
+
 
         ' Redirect to a new page after processing
 

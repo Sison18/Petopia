@@ -74,7 +74,7 @@
             float:right;
             width:8%;
             margin-top:1rem;
-            margin-right:4rem;
+            margin-right:8rem;
         }
             #btnNext:hover{
                 opacity:60%;

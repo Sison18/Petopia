@@ -64,7 +64,7 @@
          #btnNext {
              float:right;
              width:8%;
-             margin-top:3rem;
+             margin-top:5rem;
              margin-right:8rem;
          }
             #btnNext:hover{

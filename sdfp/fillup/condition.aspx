@@ -28,10 +28,10 @@
           margin:1rem;
       }
       #btnNext {  
-        float:right;
+         position:fixed;
+          right:8rem;
+          bottom:4rem; 
         width:8%;
-        margin-top:4rem;
-        margin-right:33rem;
       }
         #btnNext:hover{
             opacity:60%;
